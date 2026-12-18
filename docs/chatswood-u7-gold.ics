@@ -1,0 +1,233 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NSM Sunday Rugby//Fixtures 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NSM Sunday — Chatswood Gold 7 2026
+X-WR-CALDESC:North Shore Minis Sunday Rugby — Chatswood Gold 7 fixtures a
+ nd results 2026
+X-WR-TIMEZONE:Australia/Sydney
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Australia/Sydney
+BEGIN:STANDARD
+TZNAME:AEST
+TZOFFSETFROM:+1100
+TZOFFSETTO:+1000
+DTSTART:19700405T030000
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+TZNAME:AEDT
+TZOFFSETFROM:+1000
+TZOFFSETTO:+1100
+DTSTART:19701004T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:nsm-sunday-8b5f650116034c9bd-chatswood-u7-gold@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172353Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260503T084000
+DTEND;TZID=Australia/Sydney:20260503T094000
+SUMMARY:Chatswood Gold 7 vs Killara-West Pymble Blue 7 | RND 1
+LOCATION:Tryon Oval TT1\, East Lindfield\, Sydney NSW
+DESCRIPTION:🏉 Chatswood Gold 7 vs Killara-West Pymble Blue 7\n📍 Tryon
+  Oval TT1\, East Lindfield\n📅 Round 1 · Sun\, 3 May · 8:40am AEST\n
+ 🏆 SJRU Minis U7 Tri Time Sunday\n\nℹ️ Venues and times may change. 
+ This calendar updates automatically\n(Apple Calendar: ~every hour · Googl
+ e Calendar: up to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel
+ .app/#chatswood-u7-gold
+URL:https://nssm-rugby.vercel.app/#chatswood-u7-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-e36b9361dab307e9c-chatswood-u7-gold@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172353Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260510T084000
+DTEND;TZID=Australia/Sydney:20260510T094000
+SUMMARY:Chatswood Gold 7 vs Wakehurst Warthogs 7 | RND 2
+LOCATION:Tunks Park TT6\, Cammeray\, Sydney NSW
+DESCRIPTION:🏉 Chatswood Gold 7 vs Wakehurst Warthogs 7\n📍 Tunks Park 
+ TT6\, Cammeray\n📅 Round 2 · Sun\, 10 May · 8:40am AEST\n🏆 SJRU Min
+ is U7 Tri Time Sunday\n\nℹ️ Venues and times may change. This calendar
+  updates automatically\n(Apple Calendar: ~every hour · Google Calendar: u
+ p to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#chatswo
+ od-u7-gold
+URL:https://nssm-rugby.vercel.app/#chatswood-u7-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-a4b4969b49930cb01-chatswood-u7-gold@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172353Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260517T092000
+DTEND;TZID=Australia/Sydney:20260517T102000
+SUMMARY:Chatswood Gold 7 vs Wakehurst Wildcats 7 | RND 3
+LOCATION:Wakehurst Rugby Park TT4\, Belrose\, Sydney NSW
+DESCRIPTION:🏉 Chatswood Gold 7 vs Wakehurst Wildcats 7\n📍 Wakehurst R
+ ugby Park TT4\, Belrose\n📅 Round 3 · Sun\, 17 May · 9:20am AEST\n🏆
+  SJRU Minis U7 Tri Time Sunday\n\nℹ️ Venues and times may change. This
+  calendar updates automatically\n(Apple Calendar: ~every hour · Google Ca
+ lendar: up to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app
+ /#chatswood-u7-gold
+URL:https://nssm-rugby.vercel.app/#chatswood-u7-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-6fb7c659c96bd847d-chatswood-u7-gold@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172353Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260524T100000
+DTEND;TZID=Australia/Sydney:20260524T110000
+SUMMARY:Chatswood Gold 7 vs Lane Cove Blue 7 | RND 4
+LOCATION:Beauchamp Park TT2\, Chatswood\, Sydney NSW
+DESCRIPTION:🏉 Chatswood Gold 7 vs Lane Cove Blue 7\n📍 Beauchamp Park 
+ TT2\, Chatswood\n📅 Round 4 · Sun\, 24 May · 10:00am AEST\n🏆 SJRU M
+ inis U7 Tri Time Sunday\n\nℹ️ Venues and times may change. This calend
+ ar updates automatically\n(Apple Calendar: ~every hour · Google Calendar:
+  up to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#chats
+ wood-u7-gold
+URL:https://nssm-rugby.vercel.app/#chatswood-u7-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-731eb3ad114121567-chatswood-u7-gold@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172353Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260531T100000
+DTEND;TZID=Australia/Sydney:20260531T110000
+SUMMARY:Chatswood Gold 7 vs Killara-West Pymble Blue 7 | RND 5
+LOCATION:Hassall Park TT1\, St Ives\, Sydney NSW
+DESCRIPTION:🏉 Chatswood Gold 7 vs Killara-West Pymble Blue 7\n📍 Hassa
+ ll Park TT1\, St Ives\n📅 Round 5 · Sun\, 31 May · 10:00am AEST\n🏆 
+ SJRU Minis U7 Tri Time Sunday\n\nℹ️ Venues and times may change. This 
+ calendar updates automatically\n(Apple Calendar: ~every hour · Google Cal
+ endar: up to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/
+ #chatswood-u7-gold
+URL:https://nssm-rugby.vercel.app/#chatswood-u7-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-e5cb3c183d4465bf7-chatswood-u7-gold@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172353Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260614T100000
+DTEND;TZID=Australia/Sydney:20260614T110000
+SUMMARY:Chatswood Gold 7 vs Wakehurst Warthogs 7 | RND 6
+LOCATION:Tantallon Oval TT3\, Lane Cove North\, Sydney NSW
+DESCRIPTION:🏉 Chatswood Gold 7 vs Wakehurst Warthogs 7\n📍 Tantallon O
+ val TT3\, Lane Cove North\n📅 Round 6 · Sun\, 14 June · 10:00am AEST\n
+ 🏆 SJRU Minis U7 Tri Time Sunday\n\nℹ️ Venues and times may change. 
+ This calendar updates automatically\n(Apple Calendar: ~every hour · Googl
+ e Calendar: up to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel
+ .app/#chatswood-u7-gold
+URL:https://nssm-rugby.vercel.app/#chatswood-u7-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-18c8647d66a2f5c2f-chatswood-u7-gold@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172353Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260726T100000
+DTEND;TZID=Australia/Sydney:20260726T110000
+SUMMARY:Chatswood Gold 7 vs Hornsby 7 | RND 8
+LOCATION:Tunks Park TT3\, Cammeray\, Sydney NSW
+DESCRIPTION:🏉 Chatswood Gold 7 vs Hornsby 7\n📍 Tunks Park TT3\, Camme
+ ray\n📅 Round 8 · Sun\, 26 July · 10:00am AEST\n🏆 SJRU Minis U7 Tri
+  Time Sunday\n\nℹ️ Venues and times may change. This calendar updates 
+ automatically\n(Apple Calendar: ~every hour · Google Calendar: up to 24 h
+ rs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#chatswood-u7-gol
+ d
+URL:https://nssm-rugby.vercel.app/#chatswood-u7-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-5611367552678c96c-chatswood-u7-gold@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172353Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260802T092000
+DTEND;TZID=Australia/Sydney:20260802T102000
+SUMMARY:Chatswood Gold 7 vs Wakehurst Wasps 7 | RND 9
+LOCATION:Mark Taylor Oval TT4\, Waitara\, Sydney NSW
+DESCRIPTION:🏉 Chatswood Gold 7 vs Wakehurst Wasps 7\n📍 Mark Taylor Ov
+ al TT4\, Waitara\n📅 Round 9 · Sun\, 2 Aug · 9:20am AEST\n🏆 SJRU Mi
+ nis U7 Tri Time Sunday\n\nℹ️ Venues and times may change. This calenda
+ r updates automatically\n(Apple Calendar: ~every hour · Google Calendar: 
+ up to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#chatsw
+ ood-u7-gold
+URL:https://nssm-rugby.vercel.app/#chatswood-u7-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-FLfivHp5372oeWZvm-chatswood-u7-gold@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172353Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260809T102000
+DTEND;TZID=Australia/Sydney:20260809T112000
+SUMMARY:Chatswood Gold 7 vs Lane Cove Gold 7 | RND 10
+LOCATION:Melwood Oval TT1\, Forestville\, Sydney NSW
+DESCRIPTION:🏉 Chatswood Gold 7 vs Lane Cove Gold 7\n📍 Melwood Oval TT
+ 1\, Forestville\n📅 Round 10 · Sun\, 9 Aug · 10:20am AEST\n🏆 SJRU M
+ inis U7 Tri Time Sunday\n\nℹ️ Venues and times may change. This calend
+ ar updates automatically\n(Apple Calendar: ~every hour · Google Calendar:
+  up to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#chats
+ wood-u7-gold
+URL:https://nssm-rugby.vercel.app/#chatswood-u7-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-4ZiSAtMz2jttDXHBd-chatswood-u7-gold@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172353Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260816T104000
+DTEND;TZID=Australia/Sydney:20260816T114000
+SUMMARY:Chatswood Gold 7 vs Killara-West Pymble Gold 7 | RND 11
+LOCATION:Hassall Park TT1\, St Ives\, Sydney NSW
+DESCRIPTION:🏉 Chatswood Gold 7 vs Killara-West Pymble Gold 7\n📍 Hassa
+ ll Park TT1\, St Ives\n📅 Round 11 · Sun\, 16 Aug · 10:40am AEST\n🏆
+  SJRU Minis U7 Tri Time Sunday\n\nℹ️ Venues and times may change. This
+  calendar updates automatically\n(Apple Calendar: ~every hour · Google Ca
+ lendar: up to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app
+ /#chatswood-u7-gold
+URL:https://nssm-rugby.vercel.app/#chatswood-u7-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-2662fe5d96fbe61d1-chatswood-u7-gold@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172353Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260823T100000
+DTEND;TZID=Australia/Sydney:20260823T110000
+SUMMARY:Chatswood Gold 7 vs Lane Cove Blue 7 | RND 12
+LOCATION:Lofberg Oval TT2\, West Pymble\, Sydney NSW
+DESCRIPTION:🏉 Chatswood Gold 7 vs Lane Cove Blue 7\n📍 Lofberg Oval TT
+ 2\, West Pymble\n📅 Round 12 · Sun\, 23 Aug · 10:00am AEST\n🏆 SJRU 
+ Minis U7 Tri Time Sunday\n\nℹ️ Venues and times may change. This calen
+ dar updates automatically\n(Apple Calendar: ~every hour · Google Calendar
+ : up to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#chat
+ swood-u7-gold
+URL:https://nssm-rugby.vercel.app/#chatswood-u7-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-669a0874ce2c64332-chatswood-u7-gold@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172353Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260830T084000
+DTEND;TZID=Australia/Sydney:20260830T094000
+SUMMARY:Chatswood Gold 7 vs St Ives Blue 7 | RND 13
+LOCATION:Hassall Park TT3\, St Ives\, Sydney NSW
+DESCRIPTION:🏉 Chatswood Gold 7 vs St Ives Blue 7\n📍 Hassall Park TT3\
+ , St Ives\n📅 Round 13 · Sun\, 30 Aug · 8:40am AEST\n🏆 SJRU Minis U
+ 7 Tri Time Sunday\n\nℹ️ Venues and times may change. This calendar upd
+ ates automatically\n(Apple Calendar: ~every hour · Google Calendar: up to
+  24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#chatswood-u
+ 7-gold
+URL:https://nssm-rugby.vercel.app/#chatswood-u7-gold
+END:VEVENT
+END:VCALENDAR

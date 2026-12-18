@@ -1,0 +1,233 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NSM Sunday Rugby//Fixtures 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NSM Sunday — Wakehurst Krakens 8 2026
+X-WR-CALDESC:North Shore Minis Sunday Rugby — Wakehurst Krakens 8 fixture
+ s and results 2026
+X-WR-TIMEZONE:Australia/Sydney
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Australia/Sydney
+BEGIN:STANDARD
+TZNAME:AEST
+TZOFFSETFROM:+1100
+TZOFFSETTO:+1000
+DTSTART:19700405T030000
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+TZNAME:AEDT
+TZOFFSETFROM:+1000
+TZOFFSETTO:+1100
+DTSTART:19701004T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:nsm-sunday-512b1ad5b44cce88e-wakehurst-u8-krakens@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172354Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260503T092000
+DTEND;TZID=Australia/Sydney:20260503T102000
+SUMMARY:Wakehurst Krakens 8 vs Chatswood Black 8 | RND 1
+LOCATION:Tryon Oval TT3\, East Lindfield\, Sydney NSW
+DESCRIPTION:🏉 Wakehurst Krakens 8 vs Chatswood Black 8\n📍 Tryon Oval 
+ TT3\, East Lindfield\n📅 Round 1 · Sun\, 3 May · 9:20am AEST\n🏆 SJR
+ U Minis U8 Sunday\n\nℹ️ Venues and times may change. This calendar upd
+ ates automatically\n(Apple Calendar: ~every hour · Google Calendar: up to
+  24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#wakehurst-u
+ 8-krakens
+URL:https://nssm-rugby.vercel.app/#wakehurst-u8-krakens
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-5eaed1a3163c71895-wakehurst-u8-krakens@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172354Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260510T100000
+DTEND;TZID=Australia/Sydney:20260510T110000
+SUMMARY:Wakehurst Krakens 8 vs Chatswood Green 8 | RND 2
+LOCATION:Tunks Park TT1\, Cammeray\, Sydney NSW
+DESCRIPTION:🏉 Wakehurst Krakens 8 vs Chatswood Green 8\n📍 Tunks Park 
+ TT1\, Cammeray\n📅 Round 2 · Sun\, 10 May · 10:00am AEST\n🏆 SJRU Mi
+ nis U8 Sunday\n\nℹ️ Venues and times may change. This calendar updates
+  automatically\n(Apple Calendar: ~every hour · Google Calendar: up to 24 
+ hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#wakehurst-u8-kr
+ akens
+URL:https://nssm-rugby.vercel.app/#wakehurst-u8-krakens
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-5f2fabec1d0bef061-wakehurst-u8-krakens@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172354Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260517T084000
+DTEND;TZID=Australia/Sydney:20260517T094000
+SUMMARY:Wakehurst Krakens 8 vs Chatswood Black 8 | RND 3
+LOCATION:Melwood Oval TT1\, Forestville\, Sydney NSW
+DESCRIPTION:🏉 Wakehurst Krakens 8 vs Chatswood Black 8\n📍 Melwood Ova
+ l TT1\, Forestville\n📅 Round 3 · Sun\, 17 May · 8:40am AEST\n🏆 SJR
+ U Minis U8 Sunday\n\nℹ️ Venues and times may change. This calendar upd
+ ates automatically\n(Apple Calendar: ~every hour · Google Calendar: up to
+  24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#wakehurst-u
+ 8-krakens
+URL:https://nssm-rugby.vercel.app/#wakehurst-u8-krakens
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-ec9b4827a367e0ae3-wakehurst-u8-krakens@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172354Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260524T084000
+DTEND;TZID=Australia/Sydney:20260524T094000
+SUMMARY:Wakehurst Krakens 8 vs Lane Cove Gold 8 | RND 4
+LOCATION:Hassall Park TT2\, St Ives\, Sydney NSW
+DESCRIPTION:🏉 Wakehurst Krakens 8 vs Lane Cove Gold 8\n📍 Hassall Park
+  TT2\, St Ives\n📅 Round 4 · Sun\, 24 May · 8:40am AEST\n🏆 SJRU Min
+ is U8 Sunday\n\nℹ️ Venues and times may change. This calendar updates 
+ automatically\n(Apple Calendar: ~every hour · Google Calendar: up to 24 h
+ rs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#wakehurst-u8-kra
+ kens
+URL:https://nssm-rugby.vercel.app/#wakehurst-u8-krakens
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-5480e1f82f339c6c1-wakehurst-u8-krakens@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172354Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260531T084000
+DTEND;TZID=Australia/Sydney:20260531T094000
+SUMMARY:Wakehurst Krakens 8 vs Hornsby Black 8 | RND 5
+LOCATION:Lofberg Oval TT1\, West Pymble\, Sydney NSW
+DESCRIPTION:🏉 Wakehurst Krakens 8 vs Hornsby Black 8\n📍 Lofberg Oval 
+ TT1\, West Pymble\n📅 Round 5 · Sun\, 31 May · 8:40am AEST\n🏆 SJRU 
+ Minis U8 Sunday\n\nℹ️ Venues and times may change. This calendar updat
+ es automatically\n(Apple Calendar: ~every hour · Google Calendar: up to 2
+ 4 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#wakehurst-u8-
+ krakens
+URL:https://nssm-rugby.vercel.app/#wakehurst-u8-krakens
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-da573b7ec9974901f-wakehurst-u8-krakens@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172354Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260614T104000
+DTEND;TZID=Australia/Sydney:20260614T114000
+SUMMARY:Wakehurst Krakens 8 vs Chatswood Green 8 | RND 6
+LOCATION:James Morgan Reserve TT4\, Cromer\, Sydney NSW
+DESCRIPTION:🏉 Wakehurst Krakens 8 vs Chatswood Green 8\n📍 James Morga
+ n Reserve TT4\, Cromer\n📅 Round 6 · Sun\, 14 June · 10:40am AEST\n
+ 🏆 SJRU Minis U8 Sunday\n\nℹ️ Venues and times may change. This cale
+ ndar updates automatically\n(Apple Calendar: ~every hour · Google Calenda
+ r: up to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#wak
+ ehurst-u8-krakens
+URL:https://nssm-rugby.vercel.app/#wakehurst-u8-krakens
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-e92dff054573dc432-wakehurst-u8-krakens@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172354Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260726T080000
+DTEND;TZID=Australia/Sydney:20260726T090000
+SUMMARY:Wakehurst Krakens 8 vs Dee Why 8 | RND 8
+LOCATION:Beauchamp Park TT4\, Chatswood\, Sydney NSW
+DESCRIPTION:🏉 Wakehurst Krakens 8 vs Dee Why 8\n📍 Beauchamp Park TT4\
+ , Chatswood\n📅 Round 8 · Sun\, 26 July · 8:00am AEST\n🏆 SJRU Minis
+  U8 Sunday\n\nℹ️ Venues and times may change. This calendar updates au
+ tomatically\n(Apple Calendar: ~every hour · Google Calendar: up to 24 hrs
+  after a change)\n\n🔗 https://nssm-rugby.vercel.app/#wakehurst-u8-krake
+ ns
+URL:https://nssm-rugby.vercel.app/#wakehurst-u8-krakens
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-9a536d9731abbd382-wakehurst-u8-krakens@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172354Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260802T080000
+DTEND;TZID=Australia/Sydney:20260802T090000
+SUMMARY:Wakehurst Krakens 8 vs Dee Why 8 | RND 9
+LOCATION:Kingsford Oval TT1\, Longueville\, Sydney NSW
+DESCRIPTION:🏉 Wakehurst Krakens 8 vs Dee Why 8\n📍 Kingsford Oval TT1\
+ , Longueville\n⚠️ Moved from Tantallon Oval\n📅 Round 9 · Sun\, 2 A
+ ug · 8:00am AEST\n🏆 SJRU Minis U8 Sunday\n\nℹ️ Venues and times ma
+ y change. This calendar updates automatically\n(Apple Calendar: ~every hou
+ r · Google Calendar: up to 24 hrs after a change)\n\n🔗 https://nssm-ru
+ gby.vercel.app/#wakehurst-u8-krakens
+URL:https://nssm-rugby.vercel.app/#wakehurst-u8-krakens
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-f66fd69d251ffb054-wakehurst-u8-krakens@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172354Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260809T084000
+DTEND;TZID=Australia/Sydney:20260809T094000
+SUMMARY:Wakehurst Krakens 8 vs Killara-West Pymble/Lindfield 8 | RND 10
+LOCATION:Wakehurst Rugby Park TT4\, Belrose\, Sydney NSW
+DESCRIPTION:🏉 Wakehurst Krakens 8 vs Killara-West Pymble/Lindfield 8\n
+ 📍 Wakehurst Rugby Park TT4\, Belrose\n📅 Round 10 · Sun\, 9 Aug · 8
+ :40am AEST\n🏆 SJRU Minis U8 Sunday\n\nℹ️ Venues and times may chang
+ e. This calendar updates automatically\n(Apple Calendar: ~every hour · Go
+ ogle Calendar: up to 24 hrs after a change)\n\n🔗 https://nssm-rugby.ver
+ cel.app/#wakehurst-u8-krakens
+URL:https://nssm-rugby.vercel.app/#wakehurst-u8-krakens
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-a77fab685a060651a-wakehurst-u8-krakens@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172354Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260816T084000
+DTEND;TZID=Australia/Sydney:20260816T094000
+SUMMARY:Wakehurst Krakens 8 vs Norths Pirates Black 8 | RND 11
+LOCATION:Mark Taylor Oval TT1\, Waitara\, Sydney NSW
+DESCRIPTION:🏉 Wakehurst Krakens 8 vs Norths Pirates Black 8\n📍 Mark T
+ aylor Oval TT1\, Waitara\n📅 Round 11 · Sun\, 16 Aug · 8:40am AEST\n
+ 🏆 SJRU Minis U8 Sunday\n\nℹ️ Venues and times may change. This cale
+ ndar updates automatically\n(Apple Calendar: ~every hour · Google Calenda
+ r: up to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#wak
+ ehurst-u8-krakens
+URL:https://nssm-rugby.vercel.app/#wakehurst-u8-krakens
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-485aefb75073cb40f-wakehurst-u8-krakens@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172354Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260823T080000
+DTEND;TZID=Australia/Sydney:20260823T090000
+SUMMARY:Wakehurst Krakens 8 vs Lane Cove Blue 8 | RND 12
+LOCATION:Beauchamp Park TT2\, Chatswood\, Sydney NSW
+DESCRIPTION:🏉 Wakehurst Krakens 8 vs Lane Cove Blue 8\n📍 Beauchamp Pa
+ rk TT2\, Chatswood\n📅 Round 12 · Sun\, 23 Aug · 8:00am AEST\n🏆 SJR
+ U Minis U8 Sunday\n\nℹ️ Venues and times may change. This calendar upd
+ ates automatically\n(Apple Calendar: ~every hour · Google Calendar: up to
+  24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#wakehurst-u
+ 8-krakens
+URL:https://nssm-rugby.vercel.app/#wakehurst-u8-krakens
+END:VEVENT
+BEGIN:VEVENT
+UID:nsm-sunday-5fc7198ad4f07ed9a-wakehurst-u8-krakens@nssm-rugby.vercel.app
+SEQUENCE:0
+DTSTAMP:20261218T172354Z
+LAST-MODIFIED:20261218T172353Z
+DTSTART;TZID=Australia/Sydney:20260830T092000
+DTEND;TZID=Australia/Sydney:20260830T102000
+SUMMARY:Wakehurst Krakens 8 vs Norths Pirates Black 8 | RND 13
+LOCATION:Hassall Park TT2\, St Ives\, Sydney NSW
+DESCRIPTION:🏉 Wakehurst Krakens 8 vs Norths Pirates Black 8\n📍 Hassal
+ l Park TT2\, St Ives\n📅 Round 13 · Sun\, 30 Aug · 9:20am AEST\n🏆 S
+ JRU Minis U8 Sunday\n\nℹ️ Venues and times may change. This calendar u
+ pdates automatically\n(Apple Calendar: ~every hour · Google Calendar: up 
+ to 24 hrs after a change)\n\n🔗 https://nssm-rugby.vercel.app/#wakehurst
+ -u8-krakens
+URL:https://nssm-rugby.vercel.app/#wakehurst-u8-krakens
+END:VEVENT
+END:VCALENDAR
