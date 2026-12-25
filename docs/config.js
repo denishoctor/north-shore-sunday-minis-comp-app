@@ -126,472 +126,8 @@ window.NSM_SUNDAY_CONFIG = {
       "age": "U9"
     }
   },
-  TEAM_SLUGS: {
-    "norths-pirates-u6-white": "pu9YBDZYLYPQSYssS",
-    "kwp-u6-gold": "Yc62wf2E2vDfz7hoy",
-    "hornsby-u6": "uJPp6jdG5CrtBvCHy",
-    "lane-cove-u6-blue": "nXtZPbg5Pb9xgh6Rd",
-    "forest-u6": "twwirDZ3nFs3dHpxf",
-    "norths-pirates-u6-black": "JKf4DqCTBQNM27wsz",
-    "chatswood-u6-black": "CYgNhNBFBQCMPyjFs",
-    "wakehurst-u6-wombats": "DHRdoD6R9ceKvaZYE",
-    "chatswood-u6-green": "EskZaBDQLgvAENsfe",
-    "norths-pirates-u6-gold": "Ku2vor6ak4pXw7FA9",
-    "forest-u7-green": "8oabGeCSmRTm23tGf",
-    "forest-u7-black": "WFbv5u7EoC8LLZEAp",
-    "lane-cove-u6-gold": "wjBCCDfvXpx8QivYu",
-    "chatswood-u6-gold": "2AeqYYQtHs4sKaPnF",
-    "kwp-u6-blue": "PkDXPoiwLttEqBXqb",
-    "norths-pirates-u6-red": "Si2oBYRTRidL26rZ7",
-    "wakehurst-u6-wallabies": "ymJaTNwY3jux89Ck9",
-    "lindfield-u6": "9qtLtsMwDeFQ86H5J",
-    "norths-pirates-u7-black": "Tc3RzjML5PEatcEWC",
-    "hornsby-u7": "Cq53T4h5s3be8S5uH",
-    "norths-pirates-u7-gold": "c5MgknZYXfnEi8dye",
-    "wakehurst-u7-wildcats": "YXKtpRcuZY2pcJsvG",
-    "wakehurst-u7-wasps": "oFRNkNkZX8jap2wJw",
-    "st-ives-u7-blue": "MzNyb9tB2ZxzFzcQE",
-    "chatswood-u7-gold": "iBeagYjimSQGosTcw",
-    "kwp-u7-blue": "7uX4c5qM2Sk5fCMMc",
-    "lane-cove-u7-gold": "84q7BEamwEAGPZgc2",
-    "wakehurst-u7-warthogs": "wvLWfoHbJ3ma98kbQ",
-    "st-ives-u6-blue": "s8nwXDACJDAyqFEKA",
-    "st-ives-u6-yellow": "9xzWKyPJcHTkkfprX",
-    "norths-pirates-u7-white": "eXBshKqYwo7kiLhRx",
-    "norths-pirates-u7-red": "Z7CTp2o6AWcLiY7AP",
-    "chatswood-u8-black": "SgMo5P2wrBkSsiA75",
-    "wakehurst-u8-krakens": "LMEwhv9GKtTfiswG2",
-    "st-ives-u7-yellow": "wXumK7xeYAM7xkdkD",
-    "lane-cove-u7-blue": "52MoHPFgMFTPppk9H",
-    "chatswood-u7-green": "zuXwJ9BmQHnz36gfH",
-    "lindfield-u7": "7ji49P5fD74pry8Sh",
-    "chatswood-u8-green": "bZ59JmnzFc2gn5og6",
-    "st-ives-u8": "mmBoZi7hZRiEknpBh",
-    "hornsby-u8-red": "xy3utBwCCHhawcXz5",
-    "lane-cove-u8-gold": "azWv34qmnBYrN7atm",
-    "hornsby-u8-black": "ksPDekAJWh8uRh2Yp",
-    "norths-pirates-u8-black": "7bGNHP8djsGgvYMZY",
-    "kwp-u8-lindfield": "K6KJYRD4rKcpPgrdx",
-    "lane-cove-u8-blue": "5SyzYzsjmbeaPZsXT",
-    "dee-why-u8": "QjJ8snZyuqHRDw2jA",
-    "norths-pirates-u8-red": "rxY89HyQFHSSc56D6",
-    "chatswood-u8-gold": "BKWEZ7Kev7a3KvTRd",
-    "wakehurst-u8-kings": "ohBqYch2RBPg4rKdQ",
-    "kwp-u9-blue": "niRJgEBXWCq22gWBi",
-    "st-ives-u9": "DS2SooTLJbxdK4evD",
-    "forest-u9-white": "Pq2TtbfjRY2feqCZ4",
-    "wakehurst-u9-warriors": "9PQdi2QDcE8Zjmpwi",
-    "chatswood-u9-green": "DbR93yCwTwovLMP8T",
-    "lindfield-u9": "9ogDjvrkGZeL6fxn6",
-    "dee-why-u9-white": "Ygbs8PhhZbvAo7sYz",
-    "dee-why-u9-black": "H6AN5TiPe6iJiR7ue",
-    "lane-cove-u9-blue": "BAczTuGAgyjokt4pJ",
-    "lane-cove-u9-gold": "PyQredZ4NJS2JafcM",
-    "wakehurst-u9-wizards": "eZWrytfDMS4fq8hAB",
-    "chatswood-u9-gold": "6eZuy48XD5ByaHbCj",
-    "norths-pirates-u9-black": "skHbgazJTRmGWRTPS",
-    "norths-pirates-u9-red": "2j8fvBBrEGrrezkNG",
-    "forest-u9-green": "6kkrHbYprwFXuECaX",
-    "kwp-u7-gold": "e7BqvC4k5RA2b3vN9"
-  },
-  TEAM_META: {
-    "pu9YBDZYLYPQSYssS": {
-      "name": "Norths Pirates White 6",
-      "clubKey": "norths-pirates",
-      "age": "U6",
-      "slug": "norths-pirates-u6-white"
-    },
-    "Yc62wf2E2vDfz7hoy": {
-      "name": "Killara-West Pymble Gold 6",
-      "clubKey": "kwp",
-      "age": "U6",
-      "slug": "kwp-u6-gold"
-    },
-    "uJPp6jdG5CrtBvCHy": {
-      "name": "Hornsby 6",
-      "clubKey": "hornsby",
-      "age": "U6",
-      "slug": "hornsby-u6"
-    },
-    "nXtZPbg5Pb9xgh6Rd": {
-      "name": "Lane Cove Blue 6",
-      "clubKey": "lane-cove",
-      "age": "U6",
-      "slug": "lane-cove-u6-blue"
-    },
-    "twwirDZ3nFs3dHpxf": {
-      "name": "Forest 6",
-      "clubKey": "forest",
-      "age": "U6",
-      "slug": "forest-u6"
-    },
-    "JKf4DqCTBQNM27wsz": {
-      "name": "Norths Pirates Black 6",
-      "clubKey": "norths-pirates",
-      "age": "U6",
-      "slug": "norths-pirates-u6-black"
-    },
-    "CYgNhNBFBQCMPyjFs": {
-      "name": "Chatswood Black 6",
-      "clubKey": "chatswood",
-      "age": "U6",
-      "slug": "chatswood-u6-black"
-    },
-    "DHRdoD6R9ceKvaZYE": {
-      "name": "Wakehurst Wombats 6",
-      "clubKey": "wakehurst",
-      "age": "U6",
-      "slug": "wakehurst-u6-wombats"
-    },
-    "EskZaBDQLgvAENsfe": {
-      "name": "Chatswood Green 6",
-      "clubKey": "chatswood",
-      "age": "U6",
-      "slug": "chatswood-u6-green"
-    },
-    "Ku2vor6ak4pXw7FA9": {
-      "name": "Norths Pirates Gold 6",
-      "clubKey": "norths-pirates",
-      "age": "U6",
-      "slug": "norths-pirates-u6-gold"
-    },
-    "8oabGeCSmRTm23tGf": {
-      "name": "Forest Green 7",
-      "clubKey": "forest",
-      "age": "U7",
-      "slug": "forest-u7-green"
-    },
-    "WFbv5u7EoC8LLZEAp": {
-      "name": "Forest Black 7",
-      "clubKey": "forest",
-      "age": "U7",
-      "slug": "forest-u7-black"
-    },
-    "wjBCCDfvXpx8QivYu": {
-      "name": "Lane Cove Gold 6",
-      "clubKey": "lane-cove",
-      "age": "U6",
-      "slug": "lane-cove-u6-gold"
-    },
-    "2AeqYYQtHs4sKaPnF": {
-      "name": "Chatswood Gold 6",
-      "clubKey": "chatswood",
-      "age": "U6",
-      "slug": "chatswood-u6-gold"
-    },
-    "PkDXPoiwLttEqBXqb": {
-      "name": "Killara-West Pymble Blue 6",
-      "clubKey": "kwp",
-      "age": "U6",
-      "slug": "kwp-u6-blue"
-    },
-    "Si2oBYRTRidL26rZ7": {
-      "name": "Norths Pirates Red 6",
-      "clubKey": "norths-pirates",
-      "age": "U6",
-      "slug": "norths-pirates-u6-red"
-    },
-    "ymJaTNwY3jux89Ck9": {
-      "name": "Wakehurst Wallabies 6",
-      "clubKey": "wakehurst",
-      "age": "U6",
-      "slug": "wakehurst-u6-wallabies"
-    },
-    "9qtLtsMwDeFQ86H5J": {
-      "name": "Lindfield 6",
-      "clubKey": "lindfield",
-      "age": "U6",
-      "slug": "lindfield-u6"
-    },
-    "Tc3RzjML5PEatcEWC": {
-      "name": "Norths Pirates Black 7",
-      "clubKey": "norths-pirates",
-      "age": "U7",
-      "slug": "norths-pirates-u7-black"
-    },
-    "Cq53T4h5s3be8S5uH": {
-      "name": "Hornsby 7",
-      "clubKey": "hornsby",
-      "age": "U7",
-      "slug": "hornsby-u7"
-    },
-    "c5MgknZYXfnEi8dye": {
-      "name": "Norths Pirates Gold 7",
-      "clubKey": "norths-pirates",
-      "age": "U7",
-      "slug": "norths-pirates-u7-gold"
-    },
-    "YXKtpRcuZY2pcJsvG": {
-      "name": "Wakehurst Wildcats 7",
-      "clubKey": "wakehurst",
-      "age": "U7",
-      "slug": "wakehurst-u7-wildcats"
-    },
-    "oFRNkNkZX8jap2wJw": {
-      "name": "Wakehurst Wasps 7",
-      "clubKey": "wakehurst",
-      "age": "U7",
-      "slug": "wakehurst-u7-wasps"
-    },
-    "MzNyb9tB2ZxzFzcQE": {
-      "name": "St Ives Blue 7",
-      "clubKey": "st-ives",
-      "age": "U7",
-      "slug": "st-ives-u7-blue"
-    },
-    "iBeagYjimSQGosTcw": {
-      "name": "Chatswood Gold 7",
-      "clubKey": "chatswood",
-      "age": "U7",
-      "slug": "chatswood-u7-gold"
-    },
-    "7uX4c5qM2Sk5fCMMc": {
-      "name": "Killara-West Pymble Blue 7",
-      "clubKey": "kwp",
-      "age": "U7",
-      "slug": "kwp-u7-blue"
-    },
-    "84q7BEamwEAGPZgc2": {
-      "name": "Lane Cove Gold 7",
-      "clubKey": "lane-cove",
-      "age": "U7",
-      "slug": "lane-cove-u7-gold"
-    },
-    "wvLWfoHbJ3ma98kbQ": {
-      "name": "Wakehurst Warthogs 7",
-      "clubKey": "wakehurst",
-      "age": "U7",
-      "slug": "wakehurst-u7-warthogs"
-    },
-    "s8nwXDACJDAyqFEKA": {
-      "name": "St Ives Blue 6",
-      "clubKey": "st-ives",
-      "age": "U6",
-      "slug": "st-ives-u6-blue"
-    },
-    "9xzWKyPJcHTkkfprX": {
-      "name": "St Ives Yellow 6",
-      "clubKey": "st-ives",
-      "age": "U6",
-      "slug": "st-ives-u6-yellow"
-    },
-    "eXBshKqYwo7kiLhRx": {
-      "name": "Norths Pirates White 7",
-      "clubKey": "norths-pirates",
-      "age": "U7",
-      "slug": "norths-pirates-u7-white"
-    },
-    "Z7CTp2o6AWcLiY7AP": {
-      "name": "Norths Pirates Red 7",
-      "clubKey": "norths-pirates",
-      "age": "U7",
-      "slug": "norths-pirates-u7-red"
-    },
-    "SgMo5P2wrBkSsiA75": {
-      "name": "Chatswood Black 8",
-      "clubKey": "chatswood",
-      "age": "U8",
-      "slug": "chatswood-u8-black"
-    },
-    "LMEwhv9GKtTfiswG2": {
-      "name": "Wakehurst Krakens 8",
-      "clubKey": "wakehurst",
-      "age": "U8",
-      "slug": "wakehurst-u8-krakens"
-    },
-    "wXumK7xeYAM7xkdkD": {
-      "name": "St Ives Yellow 7",
-      "clubKey": "st-ives",
-      "age": "U7",
-      "slug": "st-ives-u7-yellow"
-    },
-    "52MoHPFgMFTPppk9H": {
-      "name": "Lane Cove Blue 7",
-      "clubKey": "lane-cove",
-      "age": "U7",
-      "slug": "lane-cove-u7-blue"
-    },
-    "zuXwJ9BmQHnz36gfH": {
-      "name": "Chatswood Green 7",
-      "clubKey": "chatswood",
-      "age": "U7",
-      "slug": "chatswood-u7-green"
-    },
-    "7ji49P5fD74pry8Sh": {
-      "name": "Lindfield 7",
-      "clubKey": "lindfield",
-      "age": "U7",
-      "slug": "lindfield-u7"
-    },
-    "bZ59JmnzFc2gn5og6": {
-      "name": "Chatswood Green 8",
-      "clubKey": "chatswood",
-      "age": "U8",
-      "slug": "chatswood-u8-green"
-    },
-    "mmBoZi7hZRiEknpBh": {
-      "name": "St Ives 8",
-      "clubKey": "st-ives",
-      "age": "U8",
-      "slug": "st-ives-u8"
-    },
-    "xy3utBwCCHhawcXz5": {
-      "name": "Hornsby Red 8",
-      "clubKey": "hornsby",
-      "age": "U8",
-      "slug": "hornsby-u8-red"
-    },
-    "azWv34qmnBYrN7atm": {
-      "name": "Lane Cove Gold 8",
-      "clubKey": "lane-cove",
-      "age": "U8",
-      "slug": "lane-cove-u8-gold"
-    },
-    "ksPDekAJWh8uRh2Yp": {
-      "name": "Hornsby Black 8",
-      "clubKey": "hornsby",
-      "age": "U8",
-      "slug": "hornsby-u8-black"
-    },
-    "7bGNHP8djsGgvYMZY": {
-      "name": "Norths Pirates Black 8",
-      "clubKey": "norths-pirates",
-      "age": "U8",
-      "slug": "norths-pirates-u8-black"
-    },
-    "K6KJYRD4rKcpPgrdx": {
-      "name": "Killara-West Pymble/Lindfield 8",
-      "clubKey": "kwp",
-      "age": "U8",
-      "slug": "kwp-u8-lindfield"
-    },
-    "5SyzYzsjmbeaPZsXT": {
-      "name": "Lane Cove Blue 8",
-      "clubKey": "lane-cove",
-      "age": "U8",
-      "slug": "lane-cove-u8-blue"
-    },
-    "QjJ8snZyuqHRDw2jA": {
-      "name": "Dee Why 8",
-      "clubKey": "dee-why",
-      "age": "U8",
-      "slug": "dee-why-u8"
-    },
-    "rxY89HyQFHSSc56D6": {
-      "name": "Norths Pirates Red 8",
-      "clubKey": "norths-pirates",
-      "age": "U8",
-      "slug": "norths-pirates-u8-red"
-    },
-    "BKWEZ7Kev7a3KvTRd": {
-      "name": "Chatswood Gold 8",
-      "clubKey": "chatswood",
-      "age": "U8",
-      "slug": "chatswood-u8-gold"
-    },
-    "ohBqYch2RBPg4rKdQ": {
-      "name": "Wakehurst Kings 8",
-      "clubKey": "wakehurst",
-      "age": "U8",
-      "slug": "wakehurst-u8-kings"
-    },
-    "niRJgEBXWCq22gWBi": {
-      "name": "Killara-West Pymble Blue 9",
-      "clubKey": "kwp",
-      "age": "U9",
-      "slug": "kwp-u9-blue"
-    },
-    "DS2SooTLJbxdK4evD": {
-      "name": "St Ives 9",
-      "clubKey": "st-ives",
-      "age": "U9",
-      "slug": "st-ives-u9"
-    },
-    "Pq2TtbfjRY2feqCZ4": {
-      "name": "Forest White 9",
-      "clubKey": "forest",
-      "age": "U9",
-      "slug": "forest-u9-white"
-    },
-    "9PQdi2QDcE8Zjmpwi": {
-      "name": "Wakehurst Warriors 9",
-      "clubKey": "wakehurst",
-      "age": "U9",
-      "slug": "wakehurst-u9-warriors"
-    },
-    "DbR93yCwTwovLMP8T": {
-      "name": "Chatswood Green 9",
-      "clubKey": "chatswood",
-      "age": "U9",
-      "slug": "chatswood-u9-green"
-    },
-    "9ogDjvrkGZeL6fxn6": {
-      "name": "Lindfield 9",
-      "clubKey": "lindfield",
-      "age": "U9",
-      "slug": "lindfield-u9"
-    },
-    "Ygbs8PhhZbvAo7sYz": {
-      "name": "Dee Why White 9",
-      "clubKey": "dee-why",
-      "age": "U9",
-      "slug": "dee-why-u9-white"
-    },
-    "H6AN5TiPe6iJiR7ue": {
-      "name": "Dee Why Black 9",
-      "clubKey": "dee-why",
-      "age": "U9",
-      "slug": "dee-why-u9-black"
-    },
-    "BAczTuGAgyjokt4pJ": {
-      "name": "Lane Cove Blue 9",
-      "clubKey": "lane-cove",
-      "age": "U9",
-      "slug": "lane-cove-u9-blue"
-    },
-    "PyQredZ4NJS2JafcM": {
-      "name": "Lane Cove Gold 9",
-      "clubKey": "lane-cove",
-      "age": "U9",
-      "slug": "lane-cove-u9-gold"
-    },
-    "eZWrytfDMS4fq8hAB": {
-      "name": "Wakehurst Wizards 9",
-      "clubKey": "wakehurst",
-      "age": "U9",
-      "slug": "wakehurst-u9-wizards"
-    },
-    "6eZuy48XD5ByaHbCj": {
-      "name": "Chatswood Gold 9",
-      "clubKey": "chatswood",
-      "age": "U9",
-      "slug": "chatswood-u9-gold"
-    },
-    "skHbgazJTRmGWRTPS": {
-      "name": "Norths Pirates Black 9",
-      "clubKey": "norths-pirates",
-      "age": "U9",
-      "slug": "norths-pirates-u9-black"
-    },
-    "2j8fvBBrEGrrezkNG": {
-      "name": "Norths Pirates Red 9",
-      "clubKey": "norths-pirates",
-      "age": "U9",
-      "slug": "norths-pirates-u9-red"
-    },
-    "6kkrHbYprwFXuECaX": {
-      "name": "Forest Green 9",
-      "clubKey": "forest",
-      "age": "U9",
-      "slug": "forest-u9-green"
-    },
-    "e7BqvC4k5RA2b3vN9": {
-      "name": "Killara-West Pymble Gold 7",
-      "clubKey": "kwp",
-      "age": "U7",
-      "slug": "kwp-u7-gold"
-    }
-  },
+  TEAM_SLUGS: {},
+  TEAM_META: {},
   VENUES: {
     "Bantry Bay Oval": {
       "suburb": "Seaforth",
@@ -767,85 +303,85 @@ window.NSM_SUNDAY_CONFIG = {
     {
       "round": 1,
       "date": "2026-05-03",
-      "status": "published",
+      "status": "scheduled",
       "finalRound": false,
       "hosts": {
         "u6u7": "Tryon Oval",
         "u8u9": "Tryon Oval"
       },
       "matches": {
-        "u6u7": 18,
-        "u8u9": 15
+        "u6u7": 0,
+        "u8u9": 0
       }
     },
     {
       "round": 2,
       "date": "2026-05-10",
-      "status": "published",
+      "status": "scheduled",
       "finalRound": false,
       "hosts": {
         "u6u7": "Tunks Park",
         "u8u9": "Tunks Park"
       },
       "matches": {
-        "u6u7": 18,
-        "u8u9": 15
+        "u6u7": 0,
+        "u8u9": 0
       }
     },
     {
       "round": 3,
       "date": "2026-05-17",
-      "status": "published",
+      "status": "scheduled",
       "finalRound": false,
       "hosts": {
         "u6u7": "Wakehurst Rugby Park",
         "u8u9": "Melwood Oval"
       },
       "matches": {
-        "u6u7": 19,
-        "u8u9": 16
+        "u6u7": 0,
+        "u8u9": 0
       }
     },
     {
       "round": 4,
       "date": "2026-05-24",
-      "status": "published",
+      "status": "scheduled",
       "finalRound": false,
       "hosts": {
         "u6u7": "Beauchamp Park",
-        "u8u9": "Hassall Park"
+        "u8u9": "Bantry Bay Oval"
       },
       "matches": {
-        "u6u7": 19,
-        "u8u9": 16
+        "u6u7": 0,
+        "u8u9": 0
       }
     },
     {
       "round": 5,
       "date": "2026-05-31",
-      "status": "published",
+      "status": "scheduled",
       "finalRound": false,
       "hosts": {
-        "u6u7": "Hassall Park",
+        "u6u7": "Tantallon Oval",
         "u8u9": "Lofberg Oval"
       },
       "matches": {
-        "u6u7": 19,
-        "u8u9": 16
+        "u6u7": 0,
+        "u8u9": 0
       }
     },
     {
       "round": 6,
       "date": "2026-06-14",
-      "status": "published",
+      "status": "scheduled",
       "finalRound": false,
       "hosts": {
-        "u6u7": "Tantallon Oval",
+        "u6u7": "Hassall Park",
         "u8u9": "James Morgan Reserve"
       },
       "matches": {
-        "u6u7": 19,
-        "u8u9": 16
+        "u6u7": 0,
+        "u8u9": 0
       }
     },
     {
@@ -866,85 +402,85 @@ window.NSM_SUNDAY_CONFIG = {
     {
       "round": 8,
       "date": "2026-07-26",
-      "status": "published",
+      "status": "scheduled",
       "finalRound": false,
       "hosts": {
         "u6u7": "Tunks Park",
         "u8u9": "Beauchamp Park"
       },
       "matches": {
-        "u6u7": 19,
-        "u8u9": 16
+        "u6u7": 0,
+        "u8u9": 0
       }
     },
     {
       "round": 9,
       "date": "2026-08-02",
-      "status": "published",
+      "status": "scheduled",
       "finalRound": false,
       "hosts": {
         "u6u7": "Mark Taylor Oval",
-        "u8u9": "Kingsford Oval"
+        "u8u9": "Wakehurst Rugby Park"
       },
       "matches": {
-        "u6u7": 19,
-        "u8u9": 14
+        "u6u7": 0,
+        "u8u9": 0
       }
     },
     {
       "round": 10,
       "date": "2026-08-09",
-      "status": "published",
+      "status": "scheduled",
       "finalRound": false,
       "hosts": {
         "u6u7": "Melwood Oval",
-        "u8u9": "Wakehurst Rugby Park"
+        "u8u9": "Tantallon Oval"
       },
       "matches": {
-        "u6u7": 18,
-        "u8u9": 14
+        "u6u7": 0,
+        "u8u9": 0
       }
     },
     {
       "round": 11,
       "date": "2026-08-16",
-      "status": "published",
+      "status": "scheduled",
       "finalRound": false,
       "hosts": {
-        "u6u7": "Hassall Park",
+        "u6u7": "Wakehurst Rugby Park",
         "u8u9": "Mark Taylor Oval"
       },
       "matches": {
-        "u6u7": 16,
-        "u8u9": 13
+        "u6u7": 0,
+        "u8u9": 0
       }
     },
     {
       "round": 12,
       "date": "2026-08-23",
-      "status": "published",
+      "status": "scheduled",
       "finalRound": false,
       "hosts": {
         "u6u7": "Lofberg Oval",
         "u8u9": "Beauchamp Park"
       },
       "matches": {
-        "u6u7": 19,
-        "u8u9": 16
+        "u6u7": 0,
+        "u8u9": 0
       }
     },
     {
       "round": 13,
       "date": "2026-08-30",
-      "status": "published",
+      "status": "scheduled",
       "finalRound": true,
       "hosts": {
         "u6u7": "Hassall Park",
         "u8u9": "Hassall Park"
       },
       "matches": {
-        "u6u7": 19,
-        "u8u9": 16
+        "u6u7": 0,
+        "u8u9": 0
       }
     }
   ],
